@@ -28,7 +28,7 @@ jobs:
       contents: write
     steps:
       - name: Keep repository active
-        uses: worm-holes/keep-gh-ci-active-action@v1
+        uses: worm-holes/keep-gh-ci-active-action@main
         with:
           days: '58'
 ```
@@ -88,11 +88,11 @@ dry-run mode on `workflow_dispatch` and on a daily schedule.
 
 ## Releases
 
-Pin the action by tag or SHA. For example, push a `v1` tag (and keep it moving
-with `v1.x.y` releases) so consumers can use:
+`@main` always tracks the latest commit on the default branch. For more
+stability you can pin a release tag or a commit SHA:
 
 ```yaml
-uses: worm-holes/keep-gh-ci-active-action@v1
+uses: worm-holes/keep-gh-ci-active-action@main
 ```
 
 ## License
