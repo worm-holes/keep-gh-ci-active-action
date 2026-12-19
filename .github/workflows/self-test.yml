@@ -1,0 +1,24 @@
+name: self-test
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+jobs:
+  self-test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run action locally (dry run)
+        id: keep-active
+        uses: ./
+        with:
+          dry-run: "true"
+
+      - name: Show result
+        run: echo "pushed=${{ steps.keep-active.outputs.pushed }}"
