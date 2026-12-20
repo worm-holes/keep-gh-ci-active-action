@@ -1,40 +1,40 @@
-name: 'Keep GitHub CI Active'
+name: "Keep GitHub CI Active"
 description: >-
   Keeps a repository active by pushing an empty commit when the last commit is
   older than a configurable number of days.
-author: 'worm-holes'
+author: "worm-holes"
 
 branding:
-  icon: 'activity'
-  color: 'green'
+  icon: "activity"
+  color: "green"
 
 inputs:
   days:
-    description: 'Number of days of inactivity before a keep-alive commit is pushed.'
+    description: "Number of days of inactivity before a keep-alive commit is pushed."
     required: false
-    default: '58'
+    default: "58"
   branch:
-    description: 'Branch the keep-alive commit is pushed to. Defaults to the branch the workflow runs on.'
+    description: "Branch the keep-alive commit is pushed to. Defaults to the branch the workflow runs on."
     required: false
-    default: ''
+    default: ""
   commit-message:
-    description: 'Commit message used for the keep-alive commit.'
+    description: "Commit message used for the keep-alive commit."
     required: false
-    default: 'chore: keep repo active [skip ci]'
+    default: "chore: keep repo active [skip ci]"
   git-user-name:
-    description: 'Git user name used for the keep-alive commit.'
+    description: "Git user name used for the keep-alive commit."
     required: false
-    default: 'github-actions[bot]'
+    default: "github-actions[bot]"
   git-user-email:
-    description: 'Git user email used for the keep-alive commit.'
+    description: "Git user email used for the keep-alive commit."
     required: false
-    default: 'github-actions[bot]@users.noreply.github.com'
+    default: "github-actions[bot]@users.noreply.github.com"
   dry-run:
     description: "If 'true', log what would be done without creating or pushing a commit."
     required: false
-    default: 'false'
+    default: "false"
   token:
-    description: 'GitHub token used to check out and push to the repository. Defaults to github.token.'
+    description: "GitHub token used to check out and push to the repository. Defaults to github.token."
     required: false
     default: ${{ github.token }}
 
@@ -44,10 +44,10 @@ outputs:
     value: ${{ steps.keep-active.outputs.pushed }}
 
 runs:
-  using: 'composite'
+  using: "composite"
   steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
       with:
         fetch-depth: 0
         token: ${{ inputs.token }}
