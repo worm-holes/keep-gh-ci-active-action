@@ -5,7 +5,7 @@ days="${INPUT_DAYS:-58}"
 branch="${INPUT_BRANCH:-${GITHUB_REF_NAME:-main}}"
 commit_message="${INPUT_COMMIT_MESSAGE:-chore: keep repo active [skip ci]}"
 git_user_name="${INPUT_GIT_USER_NAME:-github-actions[bot]}"
-git_user_email="${INPUT_GIT_USER_EMAIL:-github-actions[bot]@users.noreply.github.com}"
+git_user_email="${INPUT_GIT_USER_EMAIL:-41898282+github-actions[bot]@users.noreply.github.com}"
 dry_run="${INPUT_DRY_RUN:-false}"
 
 set_output() {

@@ -28,7 +28,7 @@ inputs:
   git-user-email:
     description: "Git user email used for the keep-alive commit."
     required: false
-    default: "github-actions[bot]@users.noreply.github.com"
+    default: "41898282+github-actions[bot]@users.noreply.github.com"
   dry-run:
     description: "If 'true', log what would be done without creating or pushing a commit."
     required: false

@@ -45,7 +45,7 @@ exceeds `days`. Nothing is pushed while the repository is still active.
 | `branch`         | No       | Branch the workflow runs on                    | Branch the keep-alive commit is pushed to.                     |
 | `commit-message` | No       | `chore: keep repo active [skip ci]`            | Commit message used for the keep-alive commit.                 |
 | `git-user-name`  | No       | `github-actions[bot]`                          | Git user name used for the keep-alive commit.                  |
-| `git-user-email` | No       | `github-actions[bot]@users.noreply.github.com` | Git user email used for the keep-alive commit.                 |
+| `git-user-email` | No       | `41898282+github-actions[bot]@users.noreply.github.com` | Git user email used for the keep-alive commit.                 |
 | `dry-run`        | No       | `false`                                        | If `true`, log what would be done without creating or pushing. |
 | `token`          | No       | `${{ github.token }}`                          | GitHub token used to check out and push to the repository.     |
 
